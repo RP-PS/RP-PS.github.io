@@ -7,7 +7,7 @@ layout: none
         {% include head.html %}
         <script>
             function attemptConnect() {
-                window.location.href = "steam://connect/play.rp-ps.ru:27015";
+                window.location.href = "steam://connect/play.gmrpps.ru:27015";
 
                 setTimeout(function() {
                     var fallbackLink = document.getElementById('fallback-link');
