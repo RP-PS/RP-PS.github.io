@@ -1,0 +1,11 @@
+services:
+  jekyll:
+    image: mirror.gcr.io/jekyll/jekyll:stable
+    container_name: jekyll
+    command: sh -c "bundle install && jekyll serve --watch --force_polling --livereload --host 0.0.0.0"
+    volumes:
+      - .:/srv/jekyll
+    ports:
+      - "127.0.0.1:4000:4000"
+      - "127.0.0.1:35729:35729"
+
